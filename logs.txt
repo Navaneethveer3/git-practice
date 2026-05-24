@@ -1,0 +1,11 @@
+[33mcommit d0f1bb9274dc736ad67a8fccce40d4b7a5a95f02[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Navaneethveer3 <navaneeth42.com@gmail.com>
+Date:   Sun May 24 21:39:14 2026 +0530
+
+    Added an extra description to the file practice.md
+
+[33mcommit 8739d427dde4d21adba7fc72c42c00d91f3a56de[m
+Author: Navaneethveer3 <navaneeth42.com@gmail.com>
+Date:   Sun May 24 21:36:57 2026 +0530
+
+    created and added practice.md file
